@@ -11,13 +11,13 @@ Uma aplicação web desenvolvida para calcular o Índice de Massa Corporal (IMC)
 O projeto tem como objetivo facilitar o cálculo do Índice de Massa Corporal (IMC), permitindo que qualquer pessoa obtenha seu resultado de maneira prática através de uma interface simples e intuitiva.
 
 ⚙️ Funcionalidades
-Inserção do nome do usuário.
-Inserção do peso em quilogramas (kg).
-Inserção da altura em metros (m).
-Cálculo automático do IMC.
-Exibição do resultado do IMC.
-Classificação do resultado.
-Informações sobre como o IMC é calculado.
+👤 Inserção do nome do usuário.
+⚖️ Inserção do peso em quilogramas (kg).
+📏 Inserção da altura em metros (m).
+🧮 Cálculo automático do IMC.
+📊 Exibição do resultado do IMC.
+📋 Classificação do resultado.
+📖 Informações sobre como o IMC é calculado.
 📐 Como funciona o cálculo?
 
 O IMC é calculado dividindo o peso da pessoa pelo quadrado de sua altura.
@@ -37,19 +37,28 @@ IMC = 60 / (1,70 × 1,70)
 IMC = 20,76
 
 🛠️ Tecnologias utilizadas
-HTML5
-CSS3
-JavaScript
+
+As tecnologias utilizadas no desenvolvimento do projeto foram:
+
+🌐 HTML5: responsável pela estruturação da página.
+🎨 CSS3: utilizado para estilização e personalização da interface.
+⚡ JavaScript: responsável pela lógica e realização dos cálculos.
 💻 Como executar o projeto localmente
-Clone este repositório:
+
+1. Clone este repositório:
+
 bash
 git clone https://github.com/joaolucas67/calculadora-IMC.git
 
-Entre na pasta do projeto:
+
+2. Entre na pasta do projeto:
+
 bash
 cd calculadora-IMC
 
-Abra o arquivo index.html no navegador.
+
+3. Abra o arquivo index.html no navegador.
+
 ⚠️ Observação
 
 As classificações apresentadas são referências para adultos. Para adolescentes, a interpretação do IMC também considera fatores como idade e sexo.
@@ -60,4 +69,6 @@ O resultado é apenas uma referência e não substitui uma avaliação profissio
 João Lucas
 Felipe de Melo
 
-Desenvolvido no componente curricular em programação web.
+<p align="center">
+  Desenvolvido no componente curricular de Programação Web.
+</p>
